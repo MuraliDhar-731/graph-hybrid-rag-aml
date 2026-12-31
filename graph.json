@@ -1,0 +1,20 @@
+{
+  "entities": [
+    {"id":"A001","label":"Sample account 001","kind":"account"},
+    {"id":"A002","label":"Sample account 002","kind":"account"},
+    {"id":"A003","label":"Sample account 003","kind":"account"},
+    {"id":"A004","label":"Sample account 004","kind":"account"},
+    {"id":"A005","label":"Sample account 005","kind":"account"},
+    {"id":"ORG01","label":"Fictional organization 01","kind":"organization"},
+    {"id":"ORG02","label":"Fictional organization 02","kind":"organization"},
+    {"id":"REF01","label":"Synthetic alert reference 01","kind":"alert_reference"}
+  ],
+  "edges":[
+    {"id":"T001","source":"A001","target":"A002","kind":"transaction","evidence":"Demo ledger record T001"},
+    {"id":"T002","source":"A002","target":"A003","kind":"transaction","evidence":"Demo ledger record T002"},
+    {"id":"R001","source":"A003","target":"ORG01","kind":"registered_to","evidence":"Synthetic onboarding record R001"},
+    {"id":"R002","source":"ORG01","target":"REF01","kind":"manual_review_reference","evidence":"Synthetic analyst reference R002"},
+    {"id":"T003","source":"A004","target":"A005","kind":"transaction","evidence":"Demo ledger record T003"},
+    {"id":"R003","source":"A005","target":"ORG02","kind":"registered_to","evidence":"Synthetic onboarding record R003"}
+  ]
+}

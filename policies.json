@@ -1,0 +1,7 @@
+[
+  {"id":"P01","title":"Evidence preservation and provenance","text":"Record linked transaction identifiers, graph relationship provenance, and source references before escalating an alert. A relationship alone is not proof of wrongdoing."},
+  {"id":"P02","title":"Alert reference review","text":"When an investigation identifies an alert reference, an analyst must review its provenance and independently verify the underlying records. Escalate only supported concerns under the internal review process; do not make automatic adverse decisions."},
+  {"id":"P03","title":"Data minimization","text":"Use pseudonymous account identifiers during review. Display only relevant records and apply appropriate access controls. Never publish personal information or customer records."},
+  {"id":"P04","title":"Analyst review and documentation","text":"Document supporting evidence and uncertainty. Record alternative explanations and seek human review before reaching a decision. A lack of evidence does not establish that an account is safe."},
+  {"id":"P05","title":"Entity relationship verification","text":"Independently validate organization and account identity links against onboarding records. Sales relationships, account connections, or common business activity are not sufficient evidence of misconduct."}
+]
